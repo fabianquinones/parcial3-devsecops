@@ -6,6 +6,6 @@ itsdangerous==2.2.0
 click==8.5.1
 blinker==1.9.0
 gunicorn==27.0.1
-packaging==26.3
+packaging==26.4
 prometheus-flask-exporter==0.23.2
 prometheus-client==0.26.0
